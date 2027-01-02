@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Seat Confirmed – Live Workshop Tomorrow, 7:00 PM IST</title>
+<meta name="claude:search" content="Thank-you and seat confirmation page for a 1-hour live digital skills workshop. Dark navy page with a green payment-success banner, a ticket card, WhatsApp group join button, Google Calendar reminder button, preparation checklist and a session preview. Similar to a webinar registration confirmation page.">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Plus+Jakarta+Sans:wght@700;800&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#070B14;--card:#0E1525;--cy:#0EA5E9;--mint:#00E676;--ink:#F1F5F9;--mut:#9AA7BF;--line:#1B2740;color-scheme:dark;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*{box-sizing:border-box}
+body{margin:0;background:#04070d;color:var(--ink);font-family:Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+.app{max-width:560px;margin:0 auto;background:var(--bg);min-height:100vh;padding-bottom:30px}
+h1,h2,h3{font-family:'Plus Jakarta Sans',Inter,sans-serif;letter-spacing:-.02em;margin:0}
+p{margin:0}
+.bar{background:linear-gradient(90deg,#059669,#0EA5E9);color:#041018;font-weight:800;font-size:12.5px;line-height:1.45;text-align:center;padding:11px 14px;letter-spacing:.01em}
+.wrap{padding:22px 18px 0}
+.rise{opacity:0;transform:translateY(18px);animation:rise .7s ease forwards;animation-delay:calc(var(--i,0)*120ms)}
+@keyframes rise{to{opacity:1;transform:none}}
+.card{background:var(--card);border:1px solid var(--line);border-radius:20px;padding:20px 18px;margin-bottom:16px}
+.hero{text-align:center;background:radial-gradient(110% 80% at 50% 0,#10213f 0,var(--card) 60%);border-color:rgba(14,165,233,.35)}
+.ck{position:relative;width:84px;height:84px;margin:0 auto 14px;border-radius:50%;display:grid;place-items:center;font-size:42px;background:rgba(0,230,118,.12);box-shadow:0 0 34px rgba(0,230,118,.5);animation:pop .7s cubic-bezier(.2,1.4,.4,1) both}
+.ck::after{content:"";position:absolute;inset:-6px;border-radius:50%;border:2px solid var(--mint);opacity:.6;animation:ring 2.2s ease-out infinite}
+@keyframes pop{from{transform:scale(.2);opacity:0}to{transform:scale(1);opacity:1}}
+@keyframes ring{0%{transform:scale(.9);opacity:.7}100%{transform:scale(1.35);opacity:0}}
+.pill{display:inline-block;background:rgba(14,165,233,.12);border:1px solid var(--cy);color:var(--cy);font-size:10.5px;font-weight:600;letter-spacing:.05em;padding:6px 12px;border-radius:99px}
+.hero h1{font-size:26px;line-height:1.2;font-weight:800;margin:14px 0 10px}
+.sub{color:var(--mut);font-size:14.5px;line-height:1.65}
+.sub b{color:var(--mint)}
+.ticket{display:grid;grid-template-columns:1.1fr 1.2fr 1fr;margin-top:18px;border:1px dashed rgba(14,165,233,.55);border-radius:16px;background:rgba(7,11,20,.7);text-align:left}
+.ticket div{padding:12px 10px;font-size:11px;color:var(--mut);line-height:1.4}
+.ticket div+div{border-left:1px dashed rgba(14,165,233,.35)}
+.ticket b{display:block;color:var(--ink);font-size:12.5px;font-weight:600;margin-top:3px}
+.ticket .ok{color:var(--mint)}
+.s1{border:2px solid var(--mint);background:linear-gradient(160deg,#06281a,var(--card) 70%);animation:rise .7s ease forwards,glowb 2.4s ease-in-out infinite;animation-delay:calc(var(--i,0)*120ms),0s}
+@keyframes glowb{0%,100%{box-shadow:0 0 0 0 rgba(0,230,118,.45),0 0 18px rgba(0,230,118,.15)}50%{box-shadow:0 0 0 9px rgba(0,230,118,0),0 0 30px rgba(0,230,118,.35)}}
+.s1 h2,.st h2{font-size:18px;line-height:1.3;margin-bottom:8px}
+.s1 p,.st p{font-size:14px;line-height:1.65;color:#B6C0D4}
+.wa{position:relative;overflow:hidden;display:block;margin-top:16px;text-align:center;text-decoration:none;background:var(--mint);color:#04110a;font:800 16.5px 'Plus Jakarta Sans',sans-serif;padding:17px 14px;border-radius:14px;box-shadow:0 8px 26px rgba(0,230,118,.4);transition:transform .2s}
+.wa::after{content:"";position:absolute;top:0;left:-60%;width:40%;height:100%;background:linear-gradient(105deg,transparent,rgba(255,255,255,.6),transparent);transform:skewX(-20deg);animation:sw 3s ease-in-out infinite}
+@keyframes sw{0%{left:-60%}40%,100%{left:130%}}
+.wa:hover{transform:scale(1.03)}.wa:active{transform:scale(.97)}
+.wa .ar{display:inline-block;transition:transform .2s}.wa:hover .ar{transform:translateX(4px)}
+.st{border-color:rgba(14,165,233,.3)}
+.cal{display:inline-block;margin-top:14px;text-decoration:none;color:var(--cy);border:1px solid var(--cy);background:rgba(14,165,233,.1);font-weight:600;font-size:14px;padding:12px 16px;border-radius:12px;transition:transform .2s,box-shadow .2s}
+.cal:hover{transform:translateY(-3px);box-shadow:0 0 20px rgba(14,165,233,.35)}
+.st{transition:transform .25s,box-shadow .25s}
+.prev{border:1px solid rgba(14,165,233,.5);background:linear-gradient(160deg,#0a2236,var(--card) 75%)}
+.prev h2{font-size:17.5px;margin-bottom:12px}
+.prev ul{list-style:none;margin:0;padding:0}
+.prev li{display:flex;gap:12px;align-items:flex-start;font-size:14px;line-height:1.55;color:#C9D2E4;padding:9px 0;border-top:1px solid var(--line)}
+.prev li:first-child{border:0}
+.prev li i{font-style:normal;font-size:20px;flex:none}
+footer{padding:6px 22px 8px;text-align:center;font-size:12.5px;color:var(--mut);line-height:1.65}
+a:focus-visible{outline:3px solid var(--mint);outline-offset:3px}
+@media (prefers-reduced-motion:reduce){.rise,.s1{opacity:1;transform:none;animation:none}.ck,.ck::after,.wa::after{animation:none}}
+</style>
+<!-- Meta Pixel -->
+<script>
+!function(f,b,e,v,n,t,s){if(f.fbq)return;n=f.fbq=function(){n.callMethod?n.callMethod.apply(n,arguments):n.queue.push(arguments)};if(!f._fbq)f._fbq=n;n.push=n;n.loaded=!0;n.version='2.0';n.queue=[];t=b.createElement(e);t.async=!0;t.src=v;s=b.getElementsByTagName(e)[0];s.parentNode.insertBefore(t,s)}(window,document,'script','https://connect.facebook.net/en_US/fbevents.js');
+fbq('init','1588252386139936');fbq('track','PageView');
+try{if(!sessionStorage.getItem('pxP')){fbq('track','Purchase',{value:9,currency:'INR'});sessionStorage.setItem('pxP','1')}}catch(e){fbq('track','Purchase',{value:9,currency:'INR'})}
+</script>
+<noscript><img height="1" width="1" style="display:none" src="https://www.facebook.com/tr?id=1588252386139936&ev=PageView&noscript=1" alt=""></noscript>
+</head>
+<body>
+<div class="app">
+<div class="bar">🎉 PAYMENT SUCCESSFUL! YOUR SEAT IS 100% CONFIRMED FOR TOMORROW, 7:00 PM IST</div>
+<div class="wrap">
+
+<div class="card hero rise" style="--i:1">
+<div class="ck" aria-hidden="true">✅</div>
+<span class="pill">🎟️ OFFICIAL WORKSHOP PASS • IDIGITALPRENEUR ECOSYSTEM</span>
+<h1>Congratulations! You’re In for Tomorrow’s Live Workshop</h1>
+<p class="sub">Your ₹9 registration is complete (remember: your ₹9 fee is <b>100% refundable</b> after attending the full 1-hour session!). Follow the 3 quick steps below right now so you don’t miss the live Zoom/Meet link.</p>
+<div class="ticket">
+<div>📅 Date &amp; Time<b>Tomorrow, 7:00 PM IST</b></div>
+<div>🎙️ Mentor<b>Mr. Ankit Bansal (12+ Yrs Experience)</b></div>
+<div>Status<b class="ok">Confirmed ✅ (Pass #IDP-709)</b></div>
+</div>
+</div>
+
+<div class="card s1 rise" style="--i:2">
+<h2>📲 Step 1: Join the Private WhatsApp Group (Mandatory)</h2>
+<p>We share the live Zoom meeting link, workbook PDF, and reminder alerts ONLY inside our official WhatsApp group 30 minutes before the session starts.</p>
+<a class="wa" id="wa" href="https://chat.whatsapp.com/Lu9vTXneBnhG21ehDTeTaR" target="_top" rel="noopener">💬 Join Official WhatsApp Group Now <span class="ar">→</span></a>
+</div>
+
+<div class="card st rise" style="--i:3">
+<h2>📅 Step 2: Save the Date &amp; Set an Alarm</h2>
+<p>Set a phone alarm for Tomorrow at 6:50 PM IST so you join 10 minutes early—seats on the live call fill up fast.</p>
+<a class="cal" id="cal" href="https://calendar.google.com/calendar/render?action=TEMPLATE" target="_blank" rel="noopener">⏰ Add Reminder to Google Calendar</a>
+</div>
+
+<div class="card st rise" style="--i:4">
+<h2>📝 Step 3: Keep a Pen, Notebook &amp; Stable Internet Ready</h2>
+<p>Mr. Ankit Bansal will break down the 60+ digital skills roadmap and online monetization blueprint step-by-step. Sit in a quiet place with headphones or a notebook.</p>
+</div>
+
+<div class="card prev rise" style="--i:5">
+<h2>🚀 Quick Sneak Peek of Tomorrow’s 1-Hour Session:</h2>
+<ul>
+<li><i>💡</i>How beginners master high-income digital skills without technical background</li>
+<li><i>💰</i>Step-by-step online business monetization roadmap</li>
+<li><i>🎁</i>How to claim your ₹9 100% attendance refund at the end of the live session</li>
+</ul>
+</div>
+
+<footer class="rise" style="--i:6">Need help accessing the WhatsApp group? Message our support team or check your registered email &amp; SMS for your Razorpay receipt.</footer>
+</div>
+</div>
+<script>
+(function(){
+var ist=new Date(Date.now()+19800000);
+ist.setUTCDate(ist.getUTCDate()+1);
+var y=ist.getUTCFullYear(),m=('0'+(ist.getUTCMonth()+1)).slice(-2),d=('0'+ist.getUTCDate()).slice(-2),day=''+y+m+d;
+var u='https://calendar.google.com/calendar/render?action=TEMPLATE'
++'&text='+encodeURIComponent('Live Digital Skills & Online Business Workshop with Mr. Ankit Bansal')
++'&dates='+day+'T190000/'+day+'T200000&ctz=Asia%2FKolkata'
++'&details='+encodeURIComponent('1-hour live workshop. Join the official WhatsApp group to get the Zoom/Meet link 30 minutes before the session.');
+document.getElementById('cal').href=u;
+})();
+</script>
+</body>
+</html>
